@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Logs
+*.log
+artifacts/feedback_log.csv
+artifacts/feedback_log_v2.csv
+
+# Raw and text-bearing datasets: keep local unless sharing is explicitly approved
+data/raw_reviews.csv
+artifacts/train.csv
+artifacts/validation.csv
+artifacts/test.csv
+artifacts/misclassified_test.csv
+artifacts/before_after_examples.csv
+
+# Temporary outputs
+*.tmp

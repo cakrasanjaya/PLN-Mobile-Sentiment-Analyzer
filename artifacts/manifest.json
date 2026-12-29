@@ -1,0 +1,100 @@
+{
+  "created_at": "2026-11-04 20:39:36",
+  "raw_count": 750,
+  "duplicate_exact": 27,
+  "duplicate_normalized": 29,
+  "empty_after_preprocessing": 3,
+  "processed_count": 747,
+  "label_distribution": {
+    "negatif": 300,
+    "netral": 150,
+    "positif": 297
+  },
+  "train_count": 517,
+  "validation_count": 114,
+  "test_count": 116,
+  "train_distribution": {
+    "negatif": 219,
+    "netral": 93,
+    "positif": 205
+  },
+  "validation_distribution": {
+    "negatif": 40,
+    "netral": 26,
+    "positif": 48
+  },
+  "test_distribution": {
+    "negatif": 41,
+    "netral": 31,
+    "positif": 44
+  },
+  "split_method": "StratifiedGroupKFold 10-fold + 2-fold",
+  "seed": 42,
+  "group_overlap": false,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "lowercase": false,
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "fit_on": "train_only",
+    "vocabulary_size": 1084,
+    "train_shape": [
+      517,
+      1084
+    ],
+    "validation_shape": [
+      114,
+      1084
+    ],
+    "test_shape": [
+      116,
+      1084
+    ],
+    "train_sparsity_percent": 98.906
+  },
+  "weak_label": {
+    "1-2": "negatif",
+    "3": "netral",
+    "4-5": "positif"
+  },
+  "sampling": {
+    "app": "PLN Mobile",
+    "package_id": "com.icon.pln123",
+    "scraped_at": "2026-11-04 20:33:01",
+    "window_days": 45,
+    "window_start": "2026-09-20 20:33:01",
+    "window_end": "2026-11-04 20:33:01",
+    "sample_per_star_target": 150,
+    "pool_count_by_star": {
+      "1": 1156,
+      "2": 191,
+      "3": 172,
+      "4": 340,
+      "5": 39561
+    },
+    "sample_count_by_star": {
+      "1": 150,
+      "2": 150,
+      "3": 150,
+      "4": 150,
+      "5": 150
+    },
+    "total_pool_count": 41420,
+    "total_sample_count": 750,
+    "note": "Maksimal 150 ulasan terbaru per bintang; sampel seimbang bukan distribusi asli seluruh ulasan.",
+    "app_context": {
+      "title": "PLN Mobile",
+      "developer": "P L N",
+      "score": 4.8676586,
+      "ratings": 1677743,
+      "reviews": 782502,
+      "installs": "10.000.000+",
+      "updated": 1792939182
+    }
+  }
+}

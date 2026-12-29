@@ -1,0 +1,18 @@
+﻿train_doc,label,fitur,tfidf
+0,negatif,mati lampu,0.5824677855996847
+0,negatif,lampu,0.5452352470968146
+0,negatif,mati,0.5302100415820725
+0,negatif,pln,0.2869270218494807
+1,negatif,penanganan,1.0
+2,negatif,lelett,1.0
+3,negatif,busuk,1.0
+4,negatif,jika ada,0.4992786365611188
+4,negatif,jika,0.45767572579803156
+4,negatif,pelanggan,0.36419801108671984
+4,negatif,ada,0.310895764106047
+4,negatif,petugasnya,0.27031065642307145
+4,negatif,chat,0.2449287627961581
+4,negatif,tolong,0.21510121226807635
+4,negatif,harus,0.21510121226807635
+4,negatif,lagi,0.2107420998918433
+4,negatif,petugas,0.2048173824272873
